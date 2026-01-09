@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduGrade - Student Grading System</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-br from-indigo-50 via-purple-50 to-blue-50 min-h-screen py-12 px-4 sm:px-6 lg:px-8">
+  
+  <!-- Main Container -->
+  <div class="max-w-7xl mx-auto">
+    
+    <!-- Page Header -->
+    <header class="text-center mb-16 sm:mb-20">
+      <!-- Brand Name -->
+      <div class="mb-6">
+        <h1 class="text-5xl sm:text-6xl lg:text-7xl font-extrabold bg-gradient-to-r from-indigo-600 via-purple-600 to-blue-600 bg-clip-text text-transparent mb-3">
+          EduGrade
+        </h1>
+        <div class="flex items-center justify-center gap-2 mb-4">
+          <div class="h-1 w-20 bg-gradient-to-r from-indigo-600 to-purple-600 rounded-full"></div>
+          <svg class="w-6 h-6 text-purple-600" fill="currentColor" viewBox="0 0 20 20">
+            <path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z"/>
+          </svg>
+          <div class="h-1 w-20 bg-gradient-to-r from-purple-600 to-blue-600 rounded-full"></div>
+        </div>
+      </div>
+      
+      <!-- Subtitle -->
+      <p class="text-xl sm:text-2xl font-semibold text-slate-700 mb-4">
+        Professional Student Grading System
+      </p>
+      <p class="text-base sm:text-lg text-slate-600 max-w-3xl mx-auto leading-relaxed">
+        Comprehensive grading evaluation system supporting Secondary School, Polytechnic, and University grading standards
+      </p>
+    </header>
+
+
+    <!-- Grading Systems Cards Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-10">
+      
+      <!-- Secondary School Card -->
+      <article class="bg-white rounded-2xl shadow-xl p-8 hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border-t-4 border-blue-500 group">
+        <div class="mb-6">
+          <div class="w-20 h-20 bg-gradient-to-br from-blue-100 to-blue-200 rounded-2xl flex items-center justify-center mb-5 group-hover:scale-110 transition-transform duration-300">
+            <svg class="w-10 h-10 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+            </svg>
+          </div>
+          <h2 class="text-2xl font-bold text-slate-800 mb-3">
+            Secondary School
+          </h2>
+          <p class="text-slate-600 text-sm leading-relaxed mb-2">
+            Evaluate student performance based on secondary school grading standards.
+          </p>
+          <p class="text-xs text-slate-500 font-medium">
+            A-F Scale • 0-100 Points
+          </p>
+        </div>
+        
+        <a href="secondary.html" class="block w-full bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white font-semibold py-3.5 px-6 rounded-xl transition-all duration-200 text-center shadow-lg hover:shadow-xl focus:outline-none focus:ring-4 focus:ring-blue-300 group-hover:scale-105">
+          Access Grading System
+        </a>
+      </article>
+
+      <!-- Polytechnic Card -->
+      <article class="bg-white rounded-2xl shadow-xl p-8 hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border-t-4 border-purple-500 group">
+        <div class="mb-6">
+          <div class="w-20 h-20 bg-gradient-to-br from-purple-100 to-purple-200 rounded-2xl flex items-center justify-center mb-5 group-hover:scale-110 transition-transform duration-300">
+            <svg class="w-10 h-10 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
+            </svg>
+          </div>
+          <h2 class="text-2xl font-bold text-slate-800 mb-3">
+            Polytechnic
+          </h2>
+          <p class="text-slate-600 text-sm leading-relaxed mb-2">
+            Calculate polytechnic grades with distinction, credit, pass, and fail classifications.
+          </p>
+          <p class="text-xs text-slate-500 font-medium">
+            Distinction • Credit • Pass • Fail
+          </p>
+        </div>
+        
+        <a href="polytechnic.html" class="block w-full bg-gradient-to-r from-purple-600 to-purple-700 hover:from-purple-700 hover:to-purple-800 text-white font-semibold py-3.5 px-6 rounded-xl transition-all duration-200 text-center shadow-lg hover:shadow-xl focus:outline-none focus:ring-4 focus:ring-purple-300 group-hover:scale-105">
+          Access Grading System
+        </a>
+      </article>
+
+      <!-- University Card -->
+      <article class="bg-white rounded-2xl shadow-xl p-8 hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border-t-4 border-emerald-500 group">
+        <div class="mb-6">
+          <div class="w-20 h-20 bg-gradient-to-br from-emerald-100 to-emerald-200 rounded-2xl flex items-center justify-center mb-5 group-hover:scale-110 transition-transform duration-300">
+            <svg class="w-10 h-10 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5z"></path>
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"></path>
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222"></path>
+            </svg>
+          </div>
+          <h2 class="text-2xl font-bold text-slate-800 mb-3">
+            University
+          </h2>
+          <p class="text-slate-600 text-sm leading-relaxed mb-2">
+            Determine university degree classifications from First Class to Third Class honors.
+          </p>
+          <p class="text-xs text-slate-500 font-medium">
+            First Class • 2:1 • 2:2 • Third Class
+          </p>
+        </div>
+        
+        <a href="university.html" class="block w-full bg-gradient-to-r from-emerald-600 to-emerald-700 hover:from-emerald-700 hover:to-emerald-800 text-white font-semibold py-3.5 px-6 rounded-xl transition-all duration-200 text-center shadow-lg hover:shadow-xl focus:outline-none focus:ring-4 focus:ring-emerald-300 group-hover:scale-105">
+          Access Grading System
+        </a>
+      </article>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="mt-20 pt-8 border-t-2 border-slate-200 text-center">
+      <div class="mb-4">
+        <p class="text-sm font-semibold text-slate-700 mb-1">EduGrade</p>
+        <p class="text-sm text-slate-500">Professional Student Grading System</p>
+      </div>
+      <p class="text-xs text-slate-400">© 2026 EduGrade • Educational Use Only</p>
+    </footer>
+
+  </div>
+
+</body>
+</html>
